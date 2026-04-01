@@ -1,0 +1,4 @@
+#ifndef PROJECTS_PLAYER_H
+#define PROJECTS_PLAYER_H
+
+#endif //PROJECTS_PLAYER_H

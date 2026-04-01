@@ -1,18 +1,21 @@
 cmake_minimum_required(VERSION 3.27)
-project(school_manager)
+project(projects)
 
 set(CMAKE_CXX_STANDARD 17)
 
-add_executable(school_manager
-        school_manager/DynamicVector/DynamicVector.h
-        school_manager/repository/repository.h
-        school_manager/repository/repository.cpp
-        school_manager/service/service.h
-        school_manager/service/service.cpp
-        school_manager/ui/ui.h
-        school_manager/ui/ui.cpp
-        school_manager/main.cpp
-        school_manager/domain/school.h
-        school_manager/domain/school.cpp
+add_executable(projects
+        projects/main.cpp
+        projects/domain/project.h
+        projects/domain/project.cpp
+        projects/DynamicVector/DynamicVector.h
+        projects/repository/repository.h
+        projects/repository/repository.cpp
+        projects/service/service.h
+        projects/service/service.cpp
+        projects/ui/ui.h
+        projects/ui/ui.cpp
+        score_manager/main.cpp
+        score_manager/domain/player.h
+        score_manager/domain/player.cpp
 
 )
